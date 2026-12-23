@@ -1,0 +1,35 @@
+{
+  "title": "Batman: Arkham Origins",
+  "package": "bao-nx",
+  "nro": "bao-nx.nro",
+  "xex": "SP.xex",
+  "shaders": true,
+  "asis": [
+    ".*"
+  ],
+  "min_pack_size": 4096,
+  "lz4": [],
+  "skip": [
+    "\\$SystemUpdate/.*",
+    "achievements/.*",
+    "AvatarAssetPack(/.*)?",
+    "nxeart"
+  ],
+  "needs": [
+    "BmGame/CookedXenon/BmGame\\.xxx"
+  ],
+  "update": {
+    "title": "title update 4",
+    "root": "disc001/",
+    "xexp": "SP.xexp"
+  },
+  "dlc": true,
+  "texts": {
+    "game": "Disc 1 of your Xbox 360 copy of Batman: Arkham Origins as an <code>.iso</code>, or the folder it was extracted to (with <code>SP.xex</code>, <code>default.xex</code>, <code>BmGame/</code> and <code>Textures/</code>). Disc 2 is the multiplayer game, which this port does not include.",
+    "no_xex": "No SP.xex: choose disc 1 (the single-player disc) as an .iso, or the folder it was extracted to. Disc 2 is the multiplayer game.",
+    "update": "Required: the game's title update 4, as the Xbox 360 package (a <code>LIVE</code> file, often named <code>tu00000001_00000000</code> or <code>TU_...</code>), or the folder it was extracted to.",
+    "dlc": "Optional: the game's downloadable content (Cold, Cold Heart, Initiation, the challenge and skin packs), as the Xbox 360 packages you have (<code>LIVE</code> or <code>PIRS</code> files), or a folder of them. They are copied whole to <code>switch/bao-nx/dlc/</code>, where the game reads them in place. Add them now: their shaders are made here, so DLC copied to the SD card later would be missing parts of its picture.",
+    "settings": "The package carries the settings file, <code>bao-nx.toml</code>, and a <code>README.md</code> with the port menu, the performance settings and the known issues.",
+    "footer": "Batman: Arkham Origins and all related characters and elements are trademarks of and &copy; DC Comics and Warner Bros. Entertainment Inc. Not affiliated with or endorsed by Warner Bros., DC, Microsoft or Nintendo."
+  }
+}
